@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Car Doctor - Auto Repair</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container nav">
+        <a class="logo" href="#"><span class="gear">⚙</span><span><b>Car</b> Doctor</span></a>
+        <button class="menu-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+        <nav class="nav-links" aria-label="Main navigation">
+          <a class="active" href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#services">Services</a>
+          <a href="#blog">Blog</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-slide active" style="background-image:url('https://images.unsplash.com/photo-1487754180451-c456f719a1fc?auto=format&fit=crop&w=1800&q=90')">
+          <div class="container hero-content"><div><h1>Affordable<br />Price For Car<br />Servicing</h1><p>Professional maintenance and repair services by trusted technicians.</p><div class="hero-actions"><a class="btn btn-accent" href="#services">Discover More</a><a class="btn btn-outline" href="#contact">Latest Project</a></div></div></div>
+        </div>
+        <div class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1625047509248-ec889cbff17f?auto=format&fit=crop&w=1800&q=90')">
+          <div class="container hero-content"><div><h1>Expert Care<br />For Every<br />Journey</h1><p>Reliable diagnostics and service you can trust.</p><div class="hero-actions"><a class="btn btn-accent" href="#services">Discover More</a><a class="btn btn-outline" href="#contact">Latest Project</a></div></div></div>
+        </div>
+        <div class="slider-controls"><button class="slider-prev" aria-label="Previous">&#8249;</button><button class="slider-next" aria-label="Next">&#8250;</button></div>
+      </section>
+
+      <section class="about section" id="about">
+        <div class="container about-grid">
+          <div class="about-images">
+            <img class="about-main" src="https://images.unsplash.com/photo-1486006920555-c77dcf18193c?auto=format&fit=crop&w=900&q=85" alt="Mechanic repairing a car" />
+            <img class="about-small" src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=500&q=85" alt="Mechanic at work" />
+          </div>
+          <div class="about-copy">
+            <span class="eyebrow">About Us</span>
+            <h2>We are qualified & of experience in this field</h2>
+            <p>Our certified team combines years of hands-on experience with modern diagnostic technology to keep your vehicle safe, reliable, and ready for the road.</p>
+            <p>From routine oil changes to complex engine repairs, we provide clear advice and dependable service every time.</p>
+            <a class="btn btn-accent" href="#services">Get More Info</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="services section" id="services">
+        <div class="container">
+          <div class="section-heading"><span class="eyebrow">Service</span><h2>Our Service Area</h2><p>Complete automotive care using quality parts and proven techniques.</p></div>
+          <div class="service-grid">
+            <article class="service-card"><img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=700&q=85" alt="Engine repair" /><div class="service-info"><h3>Engine Repair</h3><a href="#">&#8594;</a></div></article>
+            <article class="service-card"><img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=700&q=85" alt="Electrical system" /><div class="service-info"><h3>Electrical System</h3><a href="#">&#8594;</a></div></article>
+            <article class="service-card"><img src="https://images.unsplash.com/photo-1565043589221-1a6fd9ae45c7?auto=format&fit=crop&w=700&q=85" alt="Auto detailing" /><div class="service-info"><h3>Auto Detailing</h3><a href="#">&#8594;</a></div></article>
+            <article class="service-card"><img src="https://images.unsplash.com/photo-1549399542-7e3f8b79c341?auto=format&fit=crop&w=700&q=85" alt="Battery replacement" /><div class="service-info"><h3>Battery Replacement</h3><a href="#">&#8594;</a></div></article>
+            <article class="service-card"><img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=700&q=85" alt="Oil change" /><div class="service-info"><h3>Oil & Filter Change</h3><a href="#">&#8594;</a></div></article>
+            <article class="service-card"><img src="https://images.unsplash.com/photo-1597766353936-5e61d2b07ed5?auto=format&fit=crop&w=700&q=85" alt="Tire service" /><div class="service-info"><h3>Brake & Tire Service</h3><a href="#">&#8594;</a></div></article>
+          </div>
+          <div class="center-action"><a class="btn btn-outline-accent" href="#">More Services</a></div>
+        </div>
+      </section>
+
+      <section class="contact-strip" id="contact">
+        <div class="container strip-grid">
+          <div><span>We are open Monday-Friday</span><strong>7:00 am - 9:00 pm</strong></div>
+          <div><span>Have a question?</span><strong>+880 123 456 789</strong></div>
+          <div><span>Need a repair?</span><strong>Our Address</strong></div>
+        </div>
+      </section>
+
+      <section class="blog section" id="blog">
+        <div class="container">
+          <div class="section-heading"><span class="eyebrow">Blog</span><h2>Our Blog & Articles</h2><p>Helpful tips and insights from our automotive experts.</p></div>
+          <div class="blog-grid">
+            <article><img src="https://images.unsplash.com/photo-1609630875171-b1321377ee65?auto=format&fit=crop&w=700&q=85" alt="Car maintenance" /><div><span>January 12, 2026</span><h3>Five signs your car needs immediate repair</h3></div></article>
+            <article><img src="https://images.unsplash.com/photo-1559416523-140ddc3d238c?auto=format&fit=crop&w=700&q=85" alt="Car engine" /><div><span>January 08, 2026</span><h3>How to keep your engine healthy</h3></div></article>
+            <article><img src="https://images.unsplash.com/photo-1517524206127-48bbd363f3d7?auto=format&fit=crop&w=700&q=85" alt="Mechanic" /><div><span>December 28, 2025</span><h3>A simple seasonal vehicle checklist</h3></div></article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container footer-grid">
+        <div><a class="logo footer-logo" href="#"><span class="gear">⚙</span><span><b>Car</b> Doctor</span></a><p>Reliable car repair and maintenance service with experienced technicians.</p></div>
+        <div><h3>About</h3><a href="#">Our Team</a><a href="#">Projects</a><a href="#">Careers</a></div>
+        <div><h3>Company</h3><a href="#">Privacy</a><a href="#">Terms</a><a href="#">Support</a></div>
+        <div><h3>Support</h3><a href="#">Help Center</a><a href="#">Contact Us</a><a href="#">FAQ</a></div>
+      </div>
+      <div class="copyright">Copyright © 2026 Car Doctor</div>
+    </footer>
+    <script src="js/script.js"></script>
+  </body>
+</html>
